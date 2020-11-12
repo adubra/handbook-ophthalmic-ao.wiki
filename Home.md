@@ -20,3 +20,38 @@ You should now be able to view the project at https://[your-username].github.io/
 8. Open a pull request that merges your repository into alf's repository. Make sure the `gh-pages-development` branches are selected for comparison.
 
 9. Once the pull request has been reviewed and approved, your changes will be published to the site.
+
+
+### Testing Locally
+
+To view your changes locally without having to commit and publish the site, you will have to install Jekyll on your local machine. Jekyll is a static site generator that takes Markdown and HTML files and creates a complete static website. Jekyll supports Markdown and Liquid, a templating language that loads dynamic content on your site.
+
+1. Install Ruby. https://www.ruby-lang.org/en/documentation/installation/
+
+2. Install Bundler. https://bundler.io/
+
+3. Open a cmd prompt and run `gem install jekyll -v 3.9.0`. Install version 3.9.0 of Jekyll which is the [version](https://pages.github.com/versions/) GitHub Pages depends upon.
+
+3. Go to the root directory of the repository on your local machine. Open a cmd prompt and run `bundle exec jekyll new . ` to create a jekyll site in the current directory. Or, if you don't have Bundler installed, run `jekyll new .`
+
+4. Open the Gemfile that was created and follow the instructions in the file to comment out the line `gem "jekyll"` at the start of the file. Uncomment the line `gem "github-pages", group: :jekyll_plugins`. 
+
+5. Save and close the gemfile.
+
+6. Build the site by running the command `bundle exec jekyll serve` in a cmd prompt at the root of your directory.
+```
+C:\Users\cube\Documents\GitHub\ophthalmic-ao-handbook-forked>bundle exec jekyll serve
+Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked/_config.yml
+            Source: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked
+       Destination: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating...
+       Jekyll Feed: Generating feed for posts
+                    done in 1.05 seconds.
+ Auto-regeneration: enabled for 'C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked'
+    Server address: http://127.0.0.1:4000/ophthalmic-ao-handbook/
+  Server running... press ctrl-c to stop.
+```
+
+6. To preview your site, navigate to the server address, e.g. http://127.0.0.1:4000/ophthalmic-ao-handbook/.
+
