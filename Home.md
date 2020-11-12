@@ -4,8 +4,7 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 1. Click the **Fork** button at the top of the page of the repository. A copy of the repo will be cloned into your github account.
 
-2. Go to the forked repository in your account. Click **Settings** and at the bottom of the page, in the GitHub Pages section, enable github pages and choose the branch `gh_pages_development` as the source to be published.
-
+2. Go to the forked repository in your account. Click **Settings** and at the bottom of the page, in the GitHub Pages section, enable github pages and choose the branch `gh_pages_development` as the source to be published. 
 You should now be able to view the project at https://[your-username].github.io/ophthalmic-ao-handbook/.
 
 3. To work on the project, you will need to clone the repo to your computer. Go to the forked repo in your account then click **Code** then **Open with GitHub Desktop**.
