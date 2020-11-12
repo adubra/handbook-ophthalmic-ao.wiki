@@ -13,13 +13,15 @@ You should now be able to view the project at https://[your-username].github.io/
 
 5. Commit your changes to the `gh_pages_development` branch.
 
-6. Push your local commits to your github.com account by clicking **Push origin** in GitHub Desktop. Once the changes have been pushed to github.com you can view them at https://[your-username].github.io/ophthalmic-ao-handbook/.
+6. Push your local commits to your github.com account by clicking **Push origin** in GitHub Desktop. 
 
-7. When you're ready to merge the changes from your forked repository back to Alf's repository, click **Create Pull Request** in GitHub Desktop, or go to adubra/ophthalmic-ao-handbook and navigate to Pull Requests.
+7. Once the changes have been pushed to your github.com account you can view them at https://[your-username].github.io/ophthalmic-ao-handbook/.
 
-8. Open a pull request that merges your repository into alf's repository. Make sure the `gh-pages-development` branches are selected for comparison.
+8. When you're ready to merge the changes from your forked repository back to Alf's repository, click **Create Pull Request** in GitHub Desktop, or go to adubra/ophthalmic-ao-handbook and navigate to Pull Requests.
 
-9. Once the pull request has been reviewed and approved, your changes will be published to the site.
+9. Open a pull request that merges your repository into alf's repository. Make sure the `gh-pages-development` branches are selected for comparison.
+
+10. Once the pull request has been reviewed and approved, your changes will be published to the site.
 
 
 ### Testing Locally with Jekyll
