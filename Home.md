@@ -9,19 +9,21 @@ You should now be able to view the project at https://[your-username].github.io/
 
 3. To work on the project, you will need to clone the repo to your computer. Go to the forked repo in your account then click **Code** then **Open with GitHub Desktop**.
 
-4. In GitHub Desktop, check out the `gh_pages_development` branch. In your local file system, modify the project using your preferred code editor. 
+4. GitHub Desktop may ask how you are planning to use the fork. Select "To contribute to the parent project".
 
-5. Commit your changes to the `gh_pages_development` branch.
+5. In GitHub Desktop, check out the `gh_pages_development` branch. In your local file system, modify the project using your preferred code editor. 
 
-6. Push your local commits to your github.com account by clicking **Push origin** in GitHub Desktop. 
+6. Commit your changes to the `gh_pages_development` branch.
 
-7. Once the changes have been pushed to your github.com account you can view them at https://[your-username].github.io/ophthalmic-ao-handbook/.
+7. Push your local commits to your github.com account by clicking **Push origin** in GitHub Desktop. 
 
-8. When you're ready to merge the changes from your forked repository back to Alf's repository, click **Create Pull Request** in GitHub Desktop, or go to adubra/ophthalmic-ao-handbook and navigate to Pull Requests.
+8. Once the changes have been pushed to your github.com account you can view them at https://[your-username].github.io/ophthalmic-ao-handbook/.
 
-9. Open a pull request that merges your repository into alf's repository. Make sure the `gh-pages-development` branches are selected for comparison.
+9. When you're ready to merge the changes from your forked repository back to Alf's repository, click **Create Pull Request** in GitHub Desktop, or go to adubra/ophthalmic-ao-handbook and navigate to Pull Requests.
 
-10. Once the pull request has been reviewed and approved, your changes will be published to the site.
+10. Open a pull request that merges your repository into alf's repository. Make sure the `gh-pages-development` branches are selected for comparison.
+
+11. Once the pull request has been reviewed and approved, your changes will be published to the site.
 
 
 ### Testing Locally with Jekyll
