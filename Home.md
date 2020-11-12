@@ -2,7 +2,7 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 ### Contributing
 
-Click the fork button in the header of the repository. A copy of the repo will be cloned into your github account.
+Click the fork button at the top of the page of the repository. A copy of the repo will be cloned into your github account.
 
 Go to "Settings" then at the bottom of the page, in the GitHub Pages section, enable github pages and choose the branch gh_pages_development as the source to be published.
 
