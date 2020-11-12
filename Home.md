@@ -34,15 +34,9 @@ To view your changes in real-time as they would appear on the website, you must 
 
 2. Install Bundler. https://bundler.io/
 
-3. Open a cmd prompt and run `gem install jekyll -v 3.9.0`. Install version 3.9.0 of Jekyll which is the [version](https://pages.github.com/versions/) GitHub Pages depends upon.
+3. In the root directory of the repository, open a cmd prompt and run `bundle update`
 
-3. Go to the root directory of the repository on your local machine. Open a cmd prompt and run `bundle exec jekyll new . ` to create a jekyll site in the current directory. Or, if you don't have Bundler installed, run `jekyll new .`
-
-4. Open the Gemfile that was created and follow the instructions in the file to comment out the line `gem "jekyll"` at the start of the file. Uncomment the line `gem "github-pages", group: :jekyll_plugins`. 
-
-5. Save and close the gemfile.
-
-6. Build the site by running the command `bundle exec jekyll serve` in a cmd prompt at the root of your directory.
+4. Build the site by running the command `bundle exec jekyll serve`.
 ```
 C:\Users\cube\Documents\GitHub\ophthalmic-ao-handbook-forked>bundle exec jekyll serve
 Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked/_config.yml
@@ -57,6 +51,6 @@ Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked
   Server running... press ctrl-c to stop.
 ```
 
-6. To preview your site, navigate to the server address, e.g. http://127.0.0.1:4000/ophthalmic-ao-handbook/.
+5. To preview your site, navigate to the server address, e.g. http://127.0.0.1:4000/ophthalmic-ao-handbook/.
 
-7. To move your local changes to your live site, commit and push the changes.
+6. To move your local changes to your live site, commit and push the changes.
