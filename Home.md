@@ -26,7 +26,7 @@ You should now be able to view the project at https://[your-username].github.io/
 
 ### Testing Locally with Jekyll
 
-To view your changes locally without having to commit and publish the site, you will have to install Jekyll on your local machine. Jekyll is a static site generator that takes Markdown and HTML files and creates a complete static website. Jekyll supports Markdown and Liquid, a templating language that loads dynamic content on your site.
+To view your changes in real-time as they would appear on the website, you must install Jekyll on your local machine. Jekyll is a static site generator that takes Markdown and HTML files and creates a complete static website. Jekyll supports Markdown and Liquid, a templating language that loads dynamic content on your site.
 
 1. Install Ruby. https://www.ruby-lang.org/en/documentation/installation/
 
@@ -57,3 +57,4 @@ Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked
 
 6. To preview your site, navigate to the server address, e.g. http://127.0.0.1:4000/ophthalmic-ao-handbook/.
 
+7. To move your local changes to your live site, commit and push the changes.
