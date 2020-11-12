@@ -17,6 +17,6 @@ You should now be able to view the project at https://[your-username].github.io/
 
 7. When you're ready to merge the changes from your forked repository back to Alf's repository, click **Create Pull Request** in GitHub Desktop, or go to adubra/ophthalmic-ao-handbook and navigate to Pull Requests.
 
-8. Open a pull request that merges your [your-username]/ophthalmic-ao-handbook repository into adubra/ophthalmic-aco-handbook repository. Make sure the `gh-pages-development` branches are selected for comparison.
+8. Open a pull request that merges your repository into alf's repository. Make sure the `gh-pages-development` branches are selected for comparison.
 
 9. Once the pull request has been reviewed and approved, your changes will be published to the site.
