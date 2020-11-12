@@ -22,7 +22,7 @@ You should now be able to view the project at https://[your-username].github.io/
 9. Once the pull request has been reviewed and approved, your changes will be published to the site.
 
 
-### Testing Locally
+### Testing Locally with Jekyll
 
 To view your changes locally without having to commit and publish the site, you will have to install Jekyll on your local machine. Jekyll is a static site generator that takes Markdown and HTML files and creates a complete static website. Jekyll supports Markdown and Liquid, a templating language that loads dynamic content on your site.
 
