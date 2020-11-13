@@ -30,13 +30,13 @@ You should now be able to view the project at https://[your-username].github.io/
 
 To view your changes in real-time as they would appear on the website, you must install Jekyll on your local machine. Jekyll is a static site generator that takes Markdown and HTML files and creates a complete static website. Jekyll supports Markdown and Liquid, a templating language that loads dynamic content on your site.
 
-1. Install Ruby. https://www.ruby-lang.org/en/documentation/installation/
+1. Install Ruby with development kit. https://www.ruby-lang.org/en/documentation/installation/. Just in case, run the executable file as an administrator. Follow the installation instructions with the default options. Open a command window and type "ruby -v" to make sure that the installation was successful.
 
-2. Install Bundler. https://bundler.io/
+2. Install Bundler. https://bundler.io/ by running "gem install bundler" in a command window.
 
-3. In the root directory of the repository, open a cmd prompt and run `bundle update`
+3. In the root directory of the repository, open a cmd prompt and run "bundle update" in a command window
 
-4. Build the site by running the command `bundle exec jekyll serve`.
+4. Build the site by running the command `bundle exec jekyll serve` from the repository root folder in your computer (e.g., D:\ophthalmic-ao-handbook)
 ```
 C:\Users\cube\Documents\GitHub\ophthalmic-ao-handbook-forked>bundle exec jekyll serve
 Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked/_config.yml
@@ -54,3 +54,12 @@ Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked
 5. To preview your site, navigate to the server address, e.g. http://127.0.0.1:4000/ophthalmic-ao-handbook/.
 
 6. To move your local changes to your live site, commit and push the changes.
+
+
+# Notes to self about setup for editing and viewing in local computer
+- Create github account (free).
+- See section on forking to create your own copy of the repository in your github account.
+- When you want to publish your contributions to the handbook, you must create a pull request (in which YOU push the changes and the editors PULL your changes).
+- Install Microsoft Visual Studio Code. Any text/code editor could be used. This one was chosen because it displays the folder structure and content in the same window, facilitating file access.
+- Install the github desktop application. Creates a local copy of the repository so that you can edit locally before publishing.
+- See testing locally with Jeckyll
