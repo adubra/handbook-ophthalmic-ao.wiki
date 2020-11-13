@@ -57,6 +57,7 @@ Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked
 
 
 # Notes to self about setup for editing and viewing in local computer
+- Download and install git. Ensure it has been installed by running in a command prompt, `git --version`
 - Create github account (free).
 - See section on forking to create your own copy of the repository in your github account.
 - When you want to publish your contributions to the handbook, you must create a pull request (in which YOU push the changes and the editors PULL your changes).
