@@ -56,7 +56,7 @@ Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked
 6. To move your local changes to your live site, commit and push the changes.
 
 
-# Notes to self about setup for editing and viewing in local computer
+#### Notes to self about setup for editing and viewing in local computer
 - Download and install git. Ensure it has been installed by running in a command prompt, `git --version`
 - Create github account (free).
 - See section on forking to create your own copy of the repository in your github account.
