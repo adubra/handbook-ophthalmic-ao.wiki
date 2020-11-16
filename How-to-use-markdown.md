@@ -4,11 +4,11 @@ You can use markdown to style your text without needing to know any html. Howeve
 ### Headers
 
 ```
-# Header 1 with an <h1> tag
-## Header 2 with an <h2> tag
+# Header 1 
+## Header 2
 ```
-# Header 1 with an <h1> tag
-## Header 2 with an <h2> tag
+# Header 1
+## Header 2 
 
 ---
 
