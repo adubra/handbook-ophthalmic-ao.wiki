@@ -1,5 +1,10 @@
 Welcome to the ophthalmic-ao-handbook wiki!
 
+## Set up your environment
+
+1. Install git
+1. Install GitHub Desktop
+
 ### Contributing
 
 1. Click the **Fork** button at the top of the page of the repository. A copy of the repo will be cloned into your github account.
