@@ -13,19 +13,27 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 1. Go to the forked repository in your account. 
 
-1. Click **Settings** and at the bottom of the page, in the GitHub Pages section, enable github pages and choose the branch `gh_pages_development` as the source to be published.
+1. Click **Settings** and at the bottom of the page, in the GitHub Pages section, enable github pages and choose the branch `gh-pages-development` as the source to be published.
 
 1. You should now be able to view the project at https://[your-username].github.io/ophthalmic-ao-handbook/.
 
-1. To work on the project, you will need to clone the repo to your computer. Go to the forked repo in your account then click **Code** then **Open with GitHub Desktop**.
+1. To work on the project, you will need to clone the repo to your computer. Go to the forked repo in your account then click **Code** then **Open with GitHub Desktop**. 
 
 1. GitHub Desktop may ask how you are planning to use the fork. Select "To contribute to the parent project".
 
-1. In GitHub Desktop, check out the `gh_pages_development` branch. In your local file system, modify the project using your preferred code editor. 
+1. In GitHub Desktop, check out the `gh-pages-development` branch. 
 
-1. Commit your changes to the `gh_pages_development` branch.
+1. Open Visual Studio Code and under the **Start ** section, click **Open folder...**. Open the folder that contains the repo you just cloned. 
 
-1. Push your local commits to your github.com account by clicking **Push origin** in GitHub Desktop. 
+1. Modify the project files.
+
+1. Save your changes.
+
+1. Go to GitHub Desktop to see all the changes you've made.
+
+1. In GitHub Desktop, commit your changes to the `gh-pages-development` branch by entering a summary title and description of the changes at the bottom left of the application window. Press the **Commit to gh-pages-development** button.
+
+1. In GitHub Desktop, push your local commits to your github.com account by clicking **Push origin** at the top of the application window. 
 
 1. Once the changes have been pushed to your github.com account you can view them at https://[your-username].github.io/ophthalmic-ao-handbook/.
 
