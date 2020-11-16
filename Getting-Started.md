@@ -1,6 +1,6 @@
 Welcome to the ophthalmic-ao-handbook wiki!
 
-## Set up your environment
+## Setting up your environment
 
 1. Create a github account if you don't already one have. https://github.com/
 1. Download and install [git](https://git-scm.com/downloads). Ensure it has been installed by running in a command prompt, `git --version`
@@ -36,9 +36,9 @@ Welcome to the ophthalmic-ao-handbook wiki!
 1. Once the pull request has been reviewed and approved, your changes will be published to the site.
 
 
-### Testing Locally with Jekyll
+### Testing Locally with Jekyll (Optional)
 
-To view your changes in real-time as they would appear on the website, you must install Jekyll on your local machine. Jekyll is a static site generator that takes Markdown and HTML files and creates a complete static website. Jekyll supports Markdown and Liquid, a templating language that loads dynamic content on your site.
+To view your changes in real-time as they would appear on the website, you must install Jekyll on your local machine. Jekyll is a static site generator that takes Markdown and HTML files and creates a complete static website.
 
 1. Install Ruby with development kit. https://www.ruby-lang.org/en/documentation/installation/. Just in case, run the executable file as an administrator. Follow the installation instructions with the default options. Open a command window and type `ruby -v` to make sure that the installation was successful.
 
