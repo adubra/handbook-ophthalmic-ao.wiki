@@ -66,7 +66,7 @@ _You **can** combine them_
 ### Images
 
 ```
-![Average gradient of Zernike polynomials over polygons](/assets/img/polynomial_thumbnail.jpg)
+![Average gradient of Zernike polynomials over polygons]({{ site.baseurl }}//assets/img/polynomial_thumbnail.jpg)
 ```
 ![Average gradient of Zernike polynomials over polygons](https://raw.githubusercontent.com/adubra/ophthalmic-ao-handbook/gh-pages/assets/img/polynomial_thumbnail.jpg)
 
