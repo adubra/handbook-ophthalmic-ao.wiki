@@ -2,8 +2,9 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 ## Set up your environment
 
+1. Create a github account if you don't already one have. https://github.com/
 1. Download and install [git](https://git-scm.com/downloads). Ensure it has been installed by running in a command prompt, `git --version`
-1. Install GitHub Desktop
+1. Install [GitHub Desktop](https://desktop.github.com/).
 
 ### Contributing
 
