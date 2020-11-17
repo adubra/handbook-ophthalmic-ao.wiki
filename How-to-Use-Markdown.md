@@ -109,10 +109,11 @@ I think you should use an
 
 ### Code Block
 ```
+\```
+Add three backticks before and after your code block.
+\```
 ```
-A code block
-```
-```
+
 ```
 A code block
 ```
