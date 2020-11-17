@@ -70,6 +70,13 @@ _You **can** combine them_
 ```
 ![Average gradient of Zernike polynomials over polygons](https://raw.githubusercontent.com/adubra/ophthalmic-ao-handbook/gh-pages/assets/img/polynomial_thumbnail.jpg)
 
+If you want to add custom styles to your image, then use HTML.
+
+```
+<img src="{{ site.baseurl }}//assets/img/polynomial_thumbnail.jpg" class="rounded float-right" alt="Average gradient of Zernike polynomials over polygons"> 
+```
+<img src="https://raw.githubusercontent.com/adubra/ophthalmic-ao-handbook/gh-pages/assets/img/polynomial_thumbnail.jpg" class="rounded float-right" alt="Average gradient of Zernike polynomials over polygons">
+
 ---
 
 ### Links
