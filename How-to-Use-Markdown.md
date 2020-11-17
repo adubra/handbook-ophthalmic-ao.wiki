@@ -73,9 +73,9 @@ _You **can** combine them_
 If you want to add custom styles to your image, then use HTML.
 
 ```
-<img src="{{ site.baseurl }}//assets/img/polynomial_thumbnail.jpg" alt="Average gradient of Zernike polynomials over polygons" width="150" style="border: 1px solid #ddd;"> 
+<img src="{{ site.baseurl }}//assets/img/polynomial_thumbnail.jpg" alt="Average gradient of Zernike polynomials over polygons" width="150"> 
 ```
-<img src="https://raw.githubusercontent.com/adubra/ophthalmic-ao-handbook/gh-pages/assets/img/polynomial_thumbnail.jpg" alt="Average gradient of Zernike polynomials over polygons" width="150" style="border: 1px solid #ddd;">
+<img src="https://raw.githubusercontent.com/adubra/ophthalmic-ao-handbook/gh-pages/assets/img/polynomial_thumbnail.jpg" alt="Average gradient of Zernike polynomials over polygons" width="150">
 
 ---
 
