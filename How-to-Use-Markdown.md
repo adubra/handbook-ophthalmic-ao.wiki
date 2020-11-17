@@ -107,6 +107,18 @@ I think you should use an
 
 ---
 
+### Code Block
+```
+```
+A code block
+```
+```
+```
+A code block
+```
+
+---
+
 ### Task Lists
 ```
 - [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
