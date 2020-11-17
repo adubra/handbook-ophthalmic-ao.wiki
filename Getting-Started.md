@@ -50,7 +50,7 @@ To view your changes in real-time as they would appear on the website, you must 
 
 1. Install Ruby with development kit. https://www.ruby-lang.org/en/documentation/installation/. Just in case, run the executable file as an administrator. Follow the installation instructions with the default options. Open a command window and type `ruby -v` to make sure that the installation was successful.
 
-1. Install Bundler. https://bundler.io/ by running `gem install bundler` in a command window.
+1. Install Bundler by running `gem install bundler` in a command window. https://bundler.io/
 
 1. In the root directory of the repository, open a cmd prompt and run `bundle update` in a command window
 
