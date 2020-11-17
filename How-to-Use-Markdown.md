@@ -1,4 +1,4 @@
-You can use markdown to style your text without needing to know any html. However, you can also use html in the markdown page if you'd like to apply further customizations.
+You can use markdown to style your text without needing to know any html. However, you can also use html in the markdown page if you'd like to apply custom styling and classes.
 
 
 ### Headers
