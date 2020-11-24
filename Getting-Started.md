@@ -46,13 +46,10 @@ Welcome to the ophthalmic-ao-handbook wiki!
 ### Creating a Post
 
 1. Each chapter of the handbook is saved as a markdown (.md) file in the _posts folder. To add a new chapter, create a markdown file in this folder and name the file using the following format 
-
 ```
 YEAR-MONTH-DAY-title.md
 ```
-
 1. Every markdown file starts with a set of variables that define attributes about the chapter. Use the template below
-
 ```
 ---
 layout: post
