@@ -75,7 +75,7 @@ Fast-forward
  Gemfile.lock                                       | 197 +++++++-
  README.md
 ```
-1. Push the changes that were copied to your local repo to your forked repo on github.com. You can do this from GitHub Desktop or from the command line `git push origin`.
+3. Push the changes that were copied to your local repo to your forked repo on github.com. You can do this from GitHub Desktop or from the command line `git push origin`.
 
 Your local copy of the repository should now match the current upstream version.
 
