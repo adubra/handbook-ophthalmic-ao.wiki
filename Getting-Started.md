@@ -49,7 +49,7 @@ Welcome to the ophthalmic-ao-handbook wiki!
 ```
 YEAR-MONTH-DAY-title.md
 ```
-2. Every markdown file starts with a set of variables that define attributes about the chapter. Use the template below
+2. Every markdown file starts with a set of variables, called 'front matter', that define attributes about the post. Use the template below to get started. The permalink identifies the post and must be unique throughout the entire site. 
 ```
 ---
 layout: post
