@@ -23,7 +23,7 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 1. In GitHub Desktop, check out the `gh-pages-development` branch. 
 
-1. Open Visual Studio Code and under the **Start ** section, click **Open folder...**. Open the folder that contains the repo you just cloned. 
+1. Open Visual Studio Code and under the **Start** section, click **Open folder...**. Open the folder that contains the repo you just cloned. 
 
 1. Modify the project files.
 
