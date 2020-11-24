@@ -45,7 +45,7 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 ### Creating a Post
 
-1. Each chapter of the handbook is saved as a markdown (.md) file in the _posts folder. Each file starts with front matter that defines attributes about the chapter.
+1. Each chapter of the handbook is saved as a markdown (.md) file in the _posts folder. Every markdown file starts with a set of variables that define attributes about the chapter.
 
 ```
 ---
@@ -55,6 +55,8 @@ author: Alfredo Dubra
 permalink: /introduction
 ---
 ```
+
+2. To ensure you post appear in the table of contents, make note of the `permalink` in the markdown file and add it as an entry in the table of contents yaml file, found at _data -> toc.yml.
 
 
 ### Testing Locally with Jekyll (Optional)
