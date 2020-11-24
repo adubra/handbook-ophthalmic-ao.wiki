@@ -43,6 +43,40 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 1. Once the pull request has been reviewed and approved, your changes will be published to the site.
 
+### Syncing your Fork
+
+If your forked copy of the repository becomes outdated, you can sync your local copy with the current "upstream" version by using git in the command line.
+
+1. Open a command prompt in the directory where the forked repository is saved.
+1. Verify that you are connected to the "upstream" repository
+```
+$ git remote -v
+origin  https://github.com/emilyrr-stanford/ophthalmic-ao-handbook-forked.git (fetch)
+origin  https://github.com/emilyrr-stanford/ophthalmic-ao-handbook-forked.git (push)
+upstream        https://github.com/adubra/handbook-ophthalmic-ao.git (fetch)
+upstream        https://github.com/adubra/handbook-ophthalmic-ao.git (push)
+
+$ git fetch upstream
+# Grab the remotes upstream branches
+remote: Counting objects: 75, done.
+remote: Compressing objects: 100% (53/53), done.
+remote: Total 62 (delta 27), reused 44 (delta 9)
+Unpacking objects: 100% (62/62), done.
+
+$ git checkout gh-pages-development
+Already on 'gh-pages-development'
+Your branch is up to date with 'origin/gh-pages-development'
+
+$ git merge upstream/gh-pages-development
+Updating 9499551..a9d89a6
+Fast-forward
+ 404.html                                           |   1 +
+ CNAME                                              |   1 +
+ Gemfile.lock                                       | 197 +++++++-
+ README.md
+```
+
+
 ### Creating a Post
 
 1. Each chapter of the handbook is saved as a markdown (.md) file in the **_posts** folder. To add a new chapter, create a markdown file in the **_posts** folder and name the file using the following format 
