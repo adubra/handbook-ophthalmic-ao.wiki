@@ -76,6 +76,7 @@ Fast-forward
  README.md
 ```
 
+Your local copy of the repository should now match the current upstream version. If you make any changes, you will still have to commit and push your changes.
 
 ### Creating a Post
 
