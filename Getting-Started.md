@@ -49,7 +49,7 @@ Welcome to the ophthalmic-ao-handbook wiki!
 ```
 YEAR-MONTH-DAY-title.md
 ```
-1. Every markdown file starts with a set of variables that define attributes about the chapter. Use the template below
+2. Every markdown file starts with a set of variables that define attributes about the chapter. Use the template below
 ```
 ---
 layout: post
@@ -60,9 +60,9 @@ permalink: /introduction
 Write your content here.
 ```
 
-2. To add your post to the table of contents, make note of the `permalink` in the markdown file and add it as an entry in the table of contents yaml file, found at **_data** -> toc.yml.
+3. To add your post to the table of contents, make note of the `permalink` in the markdown file and add it as an entry in the table of contents yaml file, found at **_data** -> toc.yml.
 
-3. Ensure the author of the chapter is typed exactly to match the title field in the corresponding contributor markdown file, found in the **_contributors **folder.
+4. Ensure the author of the chapter is typed exactly to match the title field in the corresponding contributor markdown file, found in the **_contributors **folder.
 
 
 ### Testing Locally with Jekyll (Optional)
