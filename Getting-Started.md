@@ -43,6 +43,19 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 1. Once the pull request has been reviewed and approved, your changes will be published to the site.
 
+### Creating a Post
+
+1. Each chapter of the handbook is saved as a markdown (.md) file in the _posts folder. Each file starts with front matter that defines attributes about the chapter.
+
+```
+---
+layout: post
+title: Introduction
+author: Alfredo Dubra
+permalink: /introduction
+---
+```
+
 
 ### Testing Locally with Jekyll (Optional)
 
