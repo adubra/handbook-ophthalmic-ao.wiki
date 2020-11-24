@@ -43,7 +43,7 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 1. Once the pull request has been reviewed and approved, your changes will be published to the site.
 
-### Syncing your Fork
+### Syncing your fork
 
 If your forked copy of the repository becomes outdated, you can sync your local copy with the current "upstream" version by using git in the command line.
 
