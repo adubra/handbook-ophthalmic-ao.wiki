@@ -39,13 +39,19 @@ Welcome to the ophthalmic-ao-handbook wiki!
 
 1. When you're ready to merge the changes from your forked repository back to Alf's repository, click **Create Pull Request** in GitHub Desktop, or go to the repository in your account at github.com and navigate to Pull Requests.
 
-1. Open a pull request that merges your repository into alf's repository. Make sure the `gh-pages-development` branches are selected for comparison.
+1. Open a pull request that merges your repository into Alf's repository. Make sure the `gh-pages-development` branches are selected for comparison.
 
 1. Once the pull request has been reviewed and approved, your changes will be published to the site.
 
 ### Creating a Post
 
-1. Each chapter of the handbook is saved as a markdown (.md) file in the _posts folder. Every markdown file starts with a set of variables that define attributes about the chapter.
+1. Each chapter of the handbook is saved as a markdown (.md) file in the _posts folder. To add a new chapter, create a markdown file in this folder and name the file using the following format 
+
+```
+YEAR-MONTH-DAY-title.md
+```
+
+1. Every markdown file starts with a set of variables that define attributes about the chapter. Use the template below
 
 ```
 ---
@@ -54,6 +60,7 @@ title: Introduction
 author: Alfredo Dubra
 permalink: /introduction
 ---
+Write your content here.
 ```
 
 2. To add your post to the table of contents, make note of the `permalink` in the markdown file and add it as an entry in the table of contents yaml file, found at **_data** -> toc.yml.
