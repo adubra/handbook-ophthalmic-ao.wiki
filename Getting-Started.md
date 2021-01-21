@@ -122,11 +122,11 @@ Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked
        Jekyll Feed: Generating feed for posts
                     done in 1.05 seconds.
  Auto-regeneration: enabled for 'C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked'
-    Server address: http://127.0.0.1:4000/ophthalmic-ao-handbook/
+**    Server address: http://127.0.0.1:4000**
   Server running... press ctrl-c to stop.
 ```
 
-1. To preview your site, navigate to the server address, e.g. http://127.0.0.1:4000/ophthalmic-ao-handbook/.
+1. To preview your site, navigate to the server address, e.g.** http://127.0.0.1:4000**
 
 1. To move your local changes to your live site, commit and push the changes.
 
