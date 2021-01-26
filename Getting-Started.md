@@ -58,10 +58,6 @@ upstream        https://github.com/adubra/handbook-ophthalmic-ao.git (push)
 
 $ git fetch upstream
 # Grab the remotes upstream branches
-remote: Counting objects: 75, done.
-remote: Compressing objects: 100% (53/53), done.
-remote: Total 62 (delta 27), reused 44 (delta 9)
-Unpacking objects: 100% (62/62), done.
 
 $ git checkout gh-pages-development
 Already on 'gh-pages-development'
