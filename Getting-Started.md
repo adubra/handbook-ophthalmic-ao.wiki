@@ -97,7 +97,7 @@ Write your content here.
 4. Ensure the author of the chapter is typed exactly to match the title field in the corresponding contributor markdown file, found in the **_contributors** folder.
 
 
-### Testing Locally with Jekyll (Optional)
+### Testing Locally with Jekyll
 
 To view your changes in real-time as they would appear on the website, you must install Jekyll on your local machine. Jekyll is a static site generator that takes Markdown and HTML files and creates a complete static website.
 
@@ -122,9 +122,14 @@ Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked
   Server running... press ctrl-c to stop.
 ```
 
-1. To preview your site, navigate to the "server address", e.g.** http://127.0.0.1:4000**
+1. To preview your site, navigate to the "server address", e.g. http://127.0.0.1:4000
 
 1. To move your local changes to your live site, commit and push the changes.
+
+
+### Script to run the local web server
+If you've already set up bundler and ruby (see Testing Locally with Jekyll) then you can run the script `bundle exec jekyll serve` by double clicking the `start_web_server.bat` file.
+
 
 
 ### Notes to self about setup for editing and viewing in local computer
