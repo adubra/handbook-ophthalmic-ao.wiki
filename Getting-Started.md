@@ -128,7 +128,7 @@ Configuration file: C:/Users/cube/Documents/GitHub/ophthalmic-ao-handbook-forked
 
 
 ### Script to run the local web server
-If you've already set up bundler and ruby (see Testing Locally with Jekyll) then you can run the script `bundle exec jekyll serve` by double clicking the `start_web_server.bat` file.
+If you've already set up bundler and ruby (see Testing Locally with Jekyll) then you can quickly run the web server by by double clicking the `start_web_server.bat` file in the root directory. This bat file simply runs the command `bundle update` then `bundle exec jekyll serve`. It then opens your default browser and navigates to http://127.0.0.1:4000. Refresh the page to load the web site.
 
 
 
